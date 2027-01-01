@@ -1,0 +1,1 @@
+Lint JSON Lines records for SSH host entries. Empty input succeeds; malformed rows and missing host values produce stderr errors and a nonzero exit.
