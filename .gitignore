@@ -1,0 +1,7 @@
+*.log
+.DS_Store
+.vscode/
+.env.local
+tmp/
+*.bak
+out/
